@@ -1,4 +1,5 @@
 # 📊 Sales Performance & Data Quality Assessment
+Hariom Tomar
 
 <p align="center">
   <strong>Investigating Sales Trends | Validating Data Completeness | Improving Business Decisions</strong>
