@@ -3,6 +3,7 @@ M
 
 <p align="center">
   <strong>Investigating Sales TreHariom Tomar
+    Hariom Tomar
     nds | Validating Data Completeness | Improving Business Decisions</strong>
 </p>
 
