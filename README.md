@@ -2,7 +2,8 @@
 M
 
 <p align="center">
-  <strong>Investigating Sales Trends | Validating Data Completeness | Improving Business Decisions</strong>
+  <strong>Investigating Sales TreHariom Tomar
+    nds | Validating Data Completeness | Improving Business Decisions</strong>
 </p>
 
 <p align="center">
