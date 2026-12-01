@@ -1,5 +1,4 @@
 # 📊 Sales Performance & Data Quality Assessment
-Hariom TomarHariom Tomar
 
 
 <p align="center">
