@@ -23,7 +23,8 @@ This project analyzes **five years of sales data (2014–2018)** to evaluate bus
 During the analysis, an apparent decline in sales during 2018 raised an important business question:
 
 > **Was the business actually experiencing a performance decline, or was the reported result influenced by incomplete data?**
-
+Hariom Tomar
+> 
 Rather than accepting the reported decline at face value, I investigated the underlying dataset using **Power Query and Tableau**.
 
 By validating data completeness and comparing historical sales patterns, I identified an important reporting limitation that influenced the interpretation of 2018 business performance.
